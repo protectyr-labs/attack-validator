@@ -25,7 +25,7 @@ Binary valid/invalid classification is not enough. A technique ID like `T9999` h
 ## Quick start
 
 ```bash
-npm install @protectyr-labs/attack-validator
+npm install github:protectyr-labs/attack-validator
 ```
 
 ```typescript
